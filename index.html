@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Meghashri C, an Information Technology Engineering student and aspiring software developer skilled in C, C++, Java, Python, and DSA.">
+    <title>Meghashri C | Engineering Student & Software Developer</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="https://mir-s3-cdn-cf.behance.net/projects/404/00f14d245627823.Y3JvcCwyMjQ0LDE3NTUsMCww.jpg">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts Preconnect & Stylesheet -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="logo">
+            <a href="#home">
+                <img src="https://mir-s3-cdn-cf.behance.net/projects/404/00f14d245627823.Y3JvcCwyMjQ0LDE3NTUsMCww.jpg" alt="Meghashri Logo">
+            </a>
+        </div>
+
+        <button class="hamburger" id="menu-toggle" aria-label="Toggle Navigation Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav>
+            <!-- Updated Navbar with Blog link -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#goals" class="nav-link">Goals</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="blog.html" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h3>Hello, I'm</h3>
+                    <h1>Meghashri C</h1>
+                    <h2>Engineering Student</h2>
+                    <p>
+                        B.Tech Information Technology student at VSB Engineering College, Karur. Active learner of C, C++, Python, Java, and Data Structures &amp; Algorithms. Aspiring software developer passionate about building technology-driven solutions to solve real-world problems.
+                    </p>
+                    <div class="hero-actions">
+    <a href="#contact" class="btn btn-white">Hire Me</a>
+    <a href="resume.pdf" download class="btn btn-primary">Download Résumé</a>
+    <a href="#projects" class="btn btn-secondary" style="border-color: white; color: white; margin-left: 15px;">View Projects</a>
+</div>
+                </div>
+                <div class="hero-image">
+                    <div class="hero-image-wrapper">
+                        <!-- Link user-uploaded profile photo -->
+                        <img id="profile-img" src="img/profile.jpeg" alt="Meghashri C Profile Picture" onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop'">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about reveal-section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content reveal-item">
+                    <p class="about-text">
+                        I am Meghashri Chandrasekaren, an Information Technology student. I focus on software engineering concepts, database designs, and constructing performant code. I enjoy analyzing complex problem scopes and building clean interfaces.
+                    </p>
+                    <p class="about-text">
+                        Currently learning advanced algorithmic architectures and object-oriented methodologies to establish robust foundation for backend systems.
+                    </p>
+                    <span class="about-highlight">
+                        <i class="fa-solid fa-code-branch"></i> Core focus: Java, Python, C++ &amp; Data Structures
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills reveal-section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h4>C</h4>
+                    </div>
+
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-solid fa-terminal"></i>
+                        </div>
+                        <h4>C++</h4>
+                    </div>
+
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-brands fa-java"></i>
+                        </div>
+                        <h4>Java</h4>
+                    </div>
+
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-brands fa-python"></i>
+                        </div>
+                        <h4>Python</h4>
+                    </div>
+
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-solid fa-database"></i>
+                        </div>
+                        <h4>DBMS</h4>
+                    </div>
+
+                    <div class="skill-card reveal-item">
+                        <div class="skill-icon-container">
+                            <i class="fa-solid fa-sitemap"></i>
+                        </div>
+                        <h4>Data Structures</h4>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects reveal-section">
+            <div class="container">
+                <h2 class="section-title">My Projects</h2>
+                <div class="projects-container">
+                    
+                    <!-- Project 1: Attendance System -->
+                    <article class="project-card reveal-item">
+                        <div class="project-image">
+                            <img src="img/attendance.jpg" alt="Face Recognition Attendance System" onerror="this.src='https://images.unsplash.com/photo-1507537297725-24a1c029d3ca?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">SQLite</span>
+                            </div>
+                            <h3>Face Recognition Attendance System</h3>
+                            <p>
+                                Automated real-time classroom/office attendance management application leveraging computer vision algorithms for face recognition and local databases for secure record-keeping.
+                            </p>
+                            <button class="btn btn-primary open-project-modal" data-project="attendance">
+                                View Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: Women's Safety App -->
+                    <article class="project-card reveal-item">
+                        <div class="project-image">
+                            <img src="img/women.jpg" alt="Women Safety Application Interface" onerror="this.src='https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop'">
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Android</span>
+                                <span class="tag">Java</span>
+                                <span class="tag">Firebase</span>
+                                <span class="tag">GPS API</span>
+                            </div>
+                            <h3>Women's Safety App</h3>
+                            <p>
+                                A mobile alert application designed to ensure personal security. Features instant SOS emergency messaging, live GPS coordinate sharing, and background contact alert triggering.
+                            </p>
+                            <button class="btn btn-primary open-project-modal" data-project="women">
+                                View Details <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Career Goals Section -->
+        <section id="goals" class="goals reveal-section">
+            <div class="container">
+                <h2 class="section-title">Career Goals &amp; Roadmap</h2>
+                <div class="goals-grid">
+                    
+                    <!-- Goal 1 -->
+                    <div class="goal-card reveal-item">
+                        <div class="goal-badge badge-active">In Progress</div>
+                        <div class="goal-icon"><i class="fa-solid fa-cubes"></i></div>
+                        <span class="goal-date">2026 - 2027</span>
+                        <h3>Java Full Stack</h3>
+                        <p>
+                            Mastering Object-Oriented Java development alongside web technologies. Expanding proficiency in backend design using Spring Boot, Hibernate ORM, and REST architectures integrated with frontend environments like HTML5/CSS3 and React.
+                        </p>
+                    </div>
+
+                    <!-- Goal 2 -->
+                    <div class="goal-card reveal-item">
+                        <div class="goal-badge badge-active">In Progress</div>
+                        <div class="goal-icon"><i class="fa-solid fa-brain"></i></div>
+                        <span class="goal-date">2026 - 2027</span>
+                        <h3>Aptitude &amp; DSA</h3>
+                        <p>
+                            Acquiring deep capabilities in Data Structures &amp; Algorithms (trees, graphs, and dynamic programming) and sharpening quantitative aptitude, analytical logic, and mock code assessments required for placements.
+                        </p>
+                    </div>
+
+                    <!-- Goal 3 -->
+                    <div class="goal-card reveal-item">
+                        <div class="goal-badge badge-future">Milestone</div>
+                        <div class="goal-icon"><i class="fa-solid fa-hotel"></i></div>
+                        <span class="goal-date">2028 - 2029</span>
+                        <h3>Job in a Big MNC</h3>
+                        <p>
+                            Applying full stack concepts and structural coding skills to pass placement tests, crack technical interview frameworks, navigate systems architecture rounds, and secure a software developer career in a leading Global MNC.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience reveal-section">
+            <div class="container">
+                <h2 class="section-title">Experience</h2>
+                <div class="timeline">
+                    
+                    <!-- Experience 1 -->
+                    <div class="timeline-item reveal-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-card">
+                            <span class="timeline-date">Jun 2024 - Present</span>
+                            <h3>Frontend Developer Intern</h3>
+                            <div class="timeline-company">Bixcel Institute of Technology</div>
+                            <p>
+                                Collaborated on engineering responsive, semantic web interfaces. Gained hands-on proficiency with styling pipelines, cross-browser compatibility adjustments, and vanilla JavaScript DOM operations to improve system usability.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact reveal-section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                
+                <div class="contact-layout">
+                    <!-- Contact Info Panel -->
+                    <div class="contact-info reveal-item">
+                        <h3 class="contact-info-title">Let's Connect</h3>
+                        <p class="contact-info-text">
+                            I am open to internship opportunities, junior developer positions, and technical collaborations. Drop me a line or connect through my social profiles.
+                        </p>
+                        
+                        <div class="contact-details-grid">
+                            
+                            <!-- Email Card -->
+                            <div class="contact-card">
+                                <div class="contact-card-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <h4>Email</h4>
+                                <a href="mailto:meghashrichandrasekaren@gmail.com">meghashrichandrasekaren@gmail.com</a>
+                            </div>
+
+                            <!-- Phone Card -->
+                            <div class="contact-card">
+                                <div class="contact-card-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <h4>Phone</h4>
+                                <a href="tel:+918610657480">+91 8610657480</a>
+                            </div>
+
+                            <!-- LinkedIn Card -->
+                            <div class="contact-card">
+                                <div class="contact-card-icon">
+                                    <i class="fa-brands fa-linkedin-in"></i>
+                                </div>
+                                <h4>LinkedIn</h4>
+                                <a href="https://www.linkedin.com/in/meghashri-chandrasekaren-854985378/" target="_blank" rel="noopener">Meghashri C</a>
+                            </div>
+
+                            <!-- GitHub Card -->
+                            <div class="contact-card">
+                                <div class="contact-card-icon">
+                                    <i class="fa-brands fa-github"></i>
+                                </div>
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/meghashrichandrasekaren-svg" target="_blank" rel="noopener">meghashrichandrasekaren-svg</a>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Container -->
+                    <div class="contact-form-container reveal-item">
+                        <form class="contact-form" id="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                            <div class="form-group">
+                                <label for="form-name">Your Name</label>
+                                <input type="text" id="form-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Your Email</label>
+                                <input type="email" id="form-email" placeholder="john@example.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Your Message</label>
+                                <textarea id="form-message" placeholder="Hi Meghashri, I'd love to chat about..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">
+                                Send Message <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Meghashri Chandrasekaren. All Rights Reserved. Crafted with care &amp; clean design.</p>
+        </div>
+    </footer>
+
+    <!-- Modular Modal Window -->
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-box">
+            <span class="close" id="modal-close" aria-label="Close dialog">&times;</span>
+            <h2 id="modal-title">Project Details</h2>
+            <div id="modal-text">
+                <!-- Dynamic text content loaded via Javascript -->
+            </div>
+            <div class="modal-metadata">
+                <div class="modal-meta-item">
+                    <h4>Technologies Used</h4>
+                    <p id="modal-tech-stack">HTML, CSS</p>
+                </div>
+                <div class="modal-meta-item">
+                    <h4>GitHub Link</h4>
+                    <p><a href="https://github.com/meghashrichandrasekaren-svg" id="modal-repo-link" target="_blank" rel="noopener">View Repository <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript Bundle -->
+    <script src="app.js"></script>
+</body>
+</html>

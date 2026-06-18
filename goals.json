@@ -1,0 +1,22 @@
+{
+  "goals": [
+    {
+      "title": "Java Full Stack",
+      "date": "2026-2027",
+      "status": "In Progress",
+      "description": "Master Spring Boot, Hibernate, REST APIs, and front‑end frameworks like React."
+    },
+    {
+      "title": "Aptitude & DSA",
+      "date": "2026-2027",
+      "status": "In Progress",
+      "description": "Deep dive into data structures, algorithms, and quantitative aptitude for placements."
+    },
+    {
+      "title": "Job in a Big MNC",
+      "date": "2028-2029",
+      "status": "Milestone",
+      "description": "Secure a software developer role at a leading multinational corporation."
+    }
+  ]
+}

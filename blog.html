@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog – Meghashri C</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar" id="navbar">
+        <div class="logo"><a href="index.html"><img src="img/profile.png" alt="Meghashri Logo"></a></div>
+        <nav>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="index.html#about" class="nav-link">About</a></li>
+                <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="index.html#goals" class="nav-link">Goals</a></li>
+                <li><a href="index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="blog.html" class="nav-link active">Blog</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="blog-section" style="padding-top: var(--navbar-height);">
+            <div class="container">
+                <h1 class="section-title">Blog</h1>
+                <p class="blog-intro" style="text-align:center; color: var(--text-secondary);">
+                    Thoughts, tutorials, and updates on my journey to become a full‑stack Java developer.
+                </p>
+                <div class="blog-posts" style="margin-top:40px; display:grid; gap:30px; grid-template-columns:repeat(auto-fit, minmax(300px,1fr));">
+                    <!-- Example Post Card -->
+                    <article class="blog-card" style="background: var(--glass-bg); border:1px solid var(--glass-border); padding:20px; border-radius:var(--border-radius-md); backdrop-filter: var(--glass-backdrop);">
+                        <h3 style="color:var(--primary); margin-bottom:10px;">Getting Started with Spring Boot</h3>
+                        <p style="color:var(--text-secondary);">A quick guide on setting up a modern Java backend with Spring Boot, Maven, and embedded Tomcat.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top:15px;">Read More →</a>
+                    </article>
+                    <article class="blog-card" style="background: var(--glass-bg); border:1px solid var(--glass-border); padding:20px; border-radius:var(--border-radius-md); backdrop-filter: var(--glass-backdrop);">
+                        <h3 style="color:var(--primary); margin-bottom:10px;">Designing a Glass‑Morphic UI</h3>
+                        <p style="color:var(--text-secondary);">Explore the CSS techniques used in this portfolio to achieve a sleek glass‑morphic appearance.</p>
+                        <a href="#" class="btn btn-primary" style="margin-top:15px;">Read More →</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Meghashri Chandrasekaren. All Rights Reserved.</p>
+        </div>
+    </footer>
+<script src="app.js"></script>
+</body>
+</html>
